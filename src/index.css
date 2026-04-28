@@ -1,0 +1,39 @@
+@import url('https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-brand-light: #fcfbf9;
+  --color-brand-light-alt: #f4efeb;
+  --color-brand-dark: #191818;
+  --color-brand-gold: #b38c61;
+  --color-brand-gold-light: #dac8b7;
+  
+  --color-text-main: #2b2a29;
+  --color-text-muted: #6f6b68;
+  
+  --color-border: rgba(43, 42, 41, 0.1);
+
+  --font-serif: "Instrument Serif", serif;
+  --font-sans: "Inter", sans-serif;
+}
+
+body {
+  background-color: var(--color-brand-light);
+  color: var(--color-text-main);
+  font-family: var(--font-sans);
+  overscroll-behavior: none;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-serif);
+  color: var(--color-brand-dark);
+}
+
+.text-gradient-gold {
+  background: linear-gradient(270deg, var(--color-brand-gold), var(--color-brand-gold-light));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
